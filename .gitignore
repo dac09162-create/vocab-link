@@ -1,0 +1,6 @@
+.DS_Store
+Thumbs.db
+server.out
+server.err
+.vercel
+vocab-link-deploy.zip
